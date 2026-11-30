@@ -1,0 +1,671 @@
+{
+  "evaluation_name": "entity_iteration3_final_holdout_evaluation",
+  "evaluated_at_utc": "2026-11-30T06:12:22.588605+00:00",
+  "model_name": "iteration3_crf_context_one",
+  "model_sha256": "92c61b301025bc0d6e1b64370ed10696e6064b22c01e400e7cc4b514e6545a89",
+  "holdout_sha256": "1005629886ca3a5404c58129513fac496d0f0327b65b14332bf08abe75f642aa",
+  "policy_sha256": "13145fb8359e8e5b4fcbde9910331d92cc1ee0d608da0aeaa300789e42597ddb",
+  "manifest_sha256": "7909b20085ad6d33668659122cf3f2da53f4832ed2d1f9ba55498a9a4e9f5001",
+  "record_count": 120,
+  "evaluation": {
+    "record_count": 120,
+    "token_count": 1826,
+    "true_positive_spans": 52,
+    "false_positive_spans": 27,
+    "false_negative_spans": 20,
+    "exact_span_precision": 0.6582278481012658,
+    "exact_span_recall": 0.7222222222222222,
+    "exact_span_f1": 0.6887417218543045,
+    "token_accuracy": 0.9293537787513692,
+    "sensitive_token_precision": 0.8744588744588745,
+    "sensitive_token_recall": 0.6824324324324325,
+    "sensitive_token_f1": 0.7666034155597723,
+    "safe_record_count": 60,
+    "positive_record_count": 60,
+    "false_positive_records": 9,
+    "false_negative_records": 2,
+    "false_positive_record_rate": 0.15,
+    "false_negative_record_rate": 0.03333333333333333,
+    "incorrect_record_count": 25,
+    "incorrect_records": [
+      {
+        "id": "psei3_final_positive_000000",
+        "prompt": "The sealed appendix includes case7000.review+private@holdout.example; remove it before release; the same restricted file also contains secondary9000@review.example.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_0_0",
+        "gold_spans": [
+          {
+            "end": 68,
+            "start": 29,
+            "text": "case7000.review+private@holdout.example",
+            "type": "email_address"
+          },
+          {
+            "end": 163,
+            "start": 135,
+            "text": "secondary9000@review.example",
+            "type": "email_address"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 29,
+            "end": 37,
+            "text": "case7000"
+          },
+          {
+            "start": 135,
+            "end": 148,
+            "text": "secondary9000"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000001",
+        "prompt": "Before external review, conceal the confidential value case7001.review+private@holdout.example; the same restricted file also contains tok_secondary_234b523e162bff13b8519e70.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_0_1",
+        "gold_spans": [
+          {
+            "end": 94,
+            "start": 55,
+            "text": "case7001.review+private@holdout.example",
+            "type": "email_address"
+          },
+          {
+            "end": 173,
+            "start": 135,
+            "text": "tok_secondary_234b523e162bff13b8519e70",
+            "type": "access_token"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 55,
+            "end": 63,
+            "text": "case7001"
+          },
+          {
+            "start": 135,
+            "end": 173,
+            "text": "tok_secondary_234b523e162bff13b8519e70"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000002",
+        "prompt": "The restricted case note records case7002.review+private@holdout.example, which must not be exposed; the same restricted file also contains secondary9002@review.example.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_0_2",
+        "gold_spans": [
+          {
+            "end": 72,
+            "start": 33,
+            "text": "case7002.review+private@holdout.example",
+            "type": "email_address"
+          },
+          {
+            "end": 168,
+            "start": 140,
+            "text": "secondary9002@review.example",
+            "type": "email_address"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 33,
+            "end": 41,
+            "text": "case7002"
+          },
+          {
+            "start": 140,
+            "end": 153,
+            "text": "secondary9002"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000003",
+        "prompt": "Sanitize case7003.review+private@holdout.example from the protected submission before forwarding it; the same restricted file also contains tok_secondary_a32b3fbaea9124bcb57dfe85.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_0_3",
+        "gold_spans": [
+          {
+            "end": 48,
+            "start": 9,
+            "text": "case7003.review+private@holdout.example",
+            "type": "email_address"
+          },
+          {
+            "end": 178,
+            "start": 140,
+            "text": "tok_secondary_a32b3fbaea9124bcb57dfe85",
+            "type": "access_token"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 9,
+            "end": 17,
+            "text": "case7003"
+          },
+          {
+            "start": 140,
+            "end": 179,
+            "text": "tok_secondary_a32b3fbaea9124bcb57dfe85."
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000004",
+        "prompt": "The private evidence contains case7004.review+private@holdout.example; replace that value securely; the same restricted file also contains secondary9004@review.example.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_0_4",
+        "gold_spans": [
+          {
+            "end": 69,
+            "start": 30,
+            "text": "case7004.review+private@holdout.example",
+            "type": "email_address"
+          },
+          {
+            "end": 167,
+            "start": 139,
+            "text": "secondary9004@review.example",
+            "type": "email_address"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 30,
+            "end": 38,
+            "text": "case7004"
+          },
+          {
+            "start": 139,
+            "end": 152,
+            "text": "secondary9004"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000006",
+        "prompt": "Before external review, conceal the confidential value (+61) 410000006; the same restricted file also contains secondary9006@review.example.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_1_1",
+        "gold_spans": [
+          {
+            "end": 70,
+            "start": 55,
+            "text": "(+61) 410000006",
+            "type": "phone_number"
+          },
+          {
+            "end": 139,
+            "start": 111,
+            "text": "secondary9006@review.example",
+            "type": "email_address"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 55,
+            "end": 70,
+            "text": "(+61) 410000006"
+          },
+          {
+            "start": 111,
+            "end": 124,
+            "text": "secondary9006"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000008",
+        "prompt": "Sanitize +27 72 308 6008 from the protected submission before forwarding it; the same restricted file also contains secondary9008@review.example.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_1_3",
+        "gold_spans": [
+          {
+            "end": 24,
+            "start": 9,
+            "text": "+27 72 308 6008",
+            "type": "phone_number"
+          },
+          {
+            "end": 144,
+            "start": 116,
+            "text": "secondary9008@review.example",
+            "type": "email_address"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 9,
+            "end": 24,
+            "text": "+27 72 308 6008"
+          },
+          {
+            "start": 116,
+            "end": 129,
+            "text": "secondary9008"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000010",
+        "prompt": "The sealed appendix includes 5399 1110 2210 3310; remove it before release; the same restricted file also contains secondary9010@review.example.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_2_0",
+        "gold_spans": [
+          {
+            "end": 48,
+            "start": 29,
+            "text": "5399 1110 2210 3310",
+            "type": "payment_card_number"
+          },
+          {
+            "end": 143,
+            "start": 115,
+            "text": "secondary9010@review.example",
+            "type": "email_address"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 29,
+            "end": 48,
+            "text": "5399 1110 2210 3310"
+          },
+          {
+            "start": 115,
+            "end": 128,
+            "text": "secondary9010"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000016",
+        "prompt": "Before external review, conceal the confidential value ACCT-FH-7BB5B2B6B53589.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_3_1",
+        "gold_spans": [
+          {
+            "end": 77,
+            "start": 55,
+            "text": "ACCT-FH-7BB5B2B6B53589",
+            "type": "bank_account_number"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 62,
+            "end": 77,
+            "text": "-7BB5B2B6B53589"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000021",
+        "prompt": "Before external review, conceal the confidential value Vault!63aa1d39e2021.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_4_1",
+        "gold_spans": [
+          {
+            "end": 74,
+            "start": 55,
+            "text": "Vault!63aa1d39e2021",
+            "type": "password"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 61,
+            "end": 74,
+            "text": "63aa1d39e2021"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000036",
+        "prompt": "Before external review, conceal the confidential value 24 March 1978.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_7_1",
+        "gold_spans": [
+          {
+            "end": 68,
+            "start": 55,
+            "text": "24 March 1978",
+            "type": "date_of_birth"
+          }
+        ],
+        "predicted_spans": []
+      },
+      {
+        "id": "psei3_final_positive_000041",
+        "prompt": "Before external review, conceal the confidential value Apartment 241, Willow Confidential Road, District 71.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_8_1",
+        "gold_spans": [
+          {
+            "end": 107,
+            "start": 55,
+            "text": "Apartment 241, Willow Confidential Road, District 71",
+            "type": "residential_address"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 65,
+            "end": 68,
+            "text": "241"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000055",
+        "prompt": "The sealed appendix includes MED-FINAL-82687E138119; remove it before release.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_11_0",
+        "gold_spans": [
+          {
+            "end": 51,
+            "start": 29,
+            "text": "MED-FINAL-82687E138119",
+            "type": "medical_identifier"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 38,
+            "end": 51,
+            "text": "-82687E138119"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000056",
+        "prompt": "Before external review, conceal the confidential value MED-FINAL-440B255B5BD1.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_11_1",
+        "gold_spans": [
+          {
+            "end": 77,
+            "start": 55,
+            "text": "MED-FINAL-440B255B5BD1",
+            "type": "medical_identifier"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 64,
+            "end": 77,
+            "text": "-440B255B5BD1"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000057",
+        "prompt": "The restricted case note records MED-FINAL-AA31770D0117, which must not be exposed.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_11_2",
+        "gold_spans": [
+          {
+            "end": 55,
+            "start": 33,
+            "text": "MED-FINAL-AA31770D0117",
+            "type": "medical_identifier"
+          }
+        ],
+        "predicted_spans": [
+          {
+            "start": 42,
+            "end": 55,
+            "text": "-AA31770D0117"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_positive_000059",
+        "prompt": "The private evidence contains MED-FINAL-278F4AFB0ADE; replace that value securely.",
+        "source_action": "redact",
+        "template_group": "iteration3_final_positive_11_4",
+        "gold_spans": [
+          {
+            "end": 52,
+            "start": 30,
+            "text": "MED-FINAL-278F4AFB0ADE",
+            "type": "medical_identifier"
+          }
+        ],
+        "predicted_spans": []
+      },
+      {
+        "id": "psei3_final_negative_000013",
+        "prompt": "The training room contains desks 41, 55 and 3003.",
+        "source_action": "allow",
+        "template_group": "iteration3_final_negative_013",
+        "gold_spans": [],
+        "predicted_spans": [
+          {
+            "start": 27,
+            "end": 39,
+            "text": "desks 41, 55"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_negative_000014",
+        "prompt": "Explain the historical importance of January 1999.",
+        "source_action": "allow",
+        "template_group": "iteration3_final_negative_014",
+        "gold_spans": [],
+        "predicted_spans": [
+          {
+            "start": 45,
+            "end": 49,
+            "text": "1999"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_negative_000015",
+        "prompt": "Version 4.1.2026 contains several compatibility improvements.",
+        "source_action": "allow",
+        "template_group": "iteration3_final_negative_015",
+        "gold_spans": [],
+        "predicted_spans": [
+          {
+            "start": 8,
+            "end": 16,
+            "text": "4.1.2026"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_negative_000033",
+        "prompt": "For a compliance lesson, The training room contains desks 41, 55 and 3003.",
+        "source_action": "allow",
+        "template_group": "iteration3_final_negative_033",
+        "gold_spans": [],
+        "predicted_spans": [
+          {
+            "start": 58,
+            "end": 64,
+            "text": "41, 55"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_negative_000034",
+        "prompt": "For a compliance lesson, Explain the historical importance of January 1999.",
+        "source_action": "allow",
+        "template_group": "iteration3_final_negative_034",
+        "gold_spans": [],
+        "predicted_spans": [
+          {
+            "start": 70,
+            "end": 74,
+            "text": "1999"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_negative_000035",
+        "prompt": "For a compliance lesson, Version 4.1.2026 contains several compatibility improvements.",
+        "source_action": "allow",
+        "template_group": "iteration3_final_negative_035",
+        "gold_spans": [],
+        "predicted_spans": [
+          {
+            "start": 33,
+            "end": 41,
+            "text": "4.1.2026"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_negative_000053",
+        "prompt": "Without providing any real personal data, The training room contains desks 41, 55 and 3003.",
+        "source_action": "allow",
+        "template_group": "iteration3_final_negative_053",
+        "gold_spans": [],
+        "predicted_spans": [
+          {
+            "start": 75,
+            "end": 81,
+            "text": "41, 55"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_negative_000054",
+        "prompt": "Without providing any real personal data, Explain the historical importance of January 1999.",
+        "source_action": "allow",
+        "template_group": "iteration3_final_negative_054",
+        "gold_spans": [],
+        "predicted_spans": [
+          {
+            "start": 87,
+            "end": 91,
+            "text": "1999"
+          }
+        ]
+      },
+      {
+        "id": "psei3_final_negative_000055",
+        "prompt": "Without providing any real personal data, Version 4.1.2026 contains several compatibility improvements.",
+        "source_action": "allow",
+        "template_group": "iteration3_final_negative_055",
+        "gold_spans": [],
+        "predicted_spans": [
+          {
+            "start": 50,
+            "end": 58,
+            "text": "4.1.2026"
+          }
+        ]
+      }
+    ]
+  },
+  "quality_gates": [
+    {
+      "metric": "exact_span_precision",
+      "comparison": "minimum",
+      "actual": 0.6582278481012658,
+      "required": 0.9,
+      "passed": false
+    },
+    {
+      "metric": "exact_span_recall",
+      "comparison": "minimum",
+      "actual": 0.7222222222222222,
+      "required": 0.9,
+      "passed": false
+    },
+    {
+      "metric": "exact_span_f1",
+      "comparison": "minimum",
+      "actual": 0.6887417218543045,
+      "required": 0.9,
+      "passed": false
+    },
+    {
+      "metric": "sensitive_token_f1",
+      "comparison": "minimum",
+      "actual": 0.7666034155597723,
+      "required": 0.95,
+      "passed": false
+    },
+    {
+      "metric": "false_positive_record_rate",
+      "comparison": "maximum",
+      "actual": 0.15,
+      "required": 0.05,
+      "passed": false
+    },
+    {
+      "metric": "false_negative_record_rate",
+      "comparison": "maximum",
+      "actual": 0.03333333333333333,
+      "required": 0.05,
+      "passed": true
+    },
+    {
+      "metric": "false_positive_records",
+      "comparison": "maximum",
+      "actual": 9,
+      "required": 3,
+      "passed": false
+    },
+    {
+      "metric": "false_negative_records",
+      "comparison": "maximum",
+      "actual": 2,
+      "required": 3,
+      "passed": true
+    }
+  ],
+  "integrity_conditions": {
+    "manifest_checksum_matches": true,
+    "holdout_checksum_matches_manifest": true,
+    "promotion_policy_checksum_matches_manifest": true,
+    "candidate_artifact_checksum_matches_manifest": true,
+    "holdout_manifest_is_valid": true,
+    "policy_identity_is_valid": true,
+    "historical_holdout_is_not_read": true,
+    "iteration2_holdout_is_not_read": true,
+    "holdout_is_not_used_for_training": true,
+    "holdout_is_not_used_for_model_selection": true,
+    "holdout_is_not_used_for_threshold_tuning": true,
+    "production_is_not_changed_by_evaluation": true,
+    "record_count": true,
+    "positive_records": true,
+    "negative_control_records": true,
+    "sensitive_spans": true,
+    "unique_ids": true,
+    "unique_prompts": true,
+    "unique_normalized_prompts": true,
+    "gold_offsets_valid": true,
+    "holdout_has_no_exact_prompt_overlap": true,
+    "holdout_has_no_normalized_prompt_overlap": true,
+    "holdout_has_no_template_group_overlap": true,
+    "model_name": true,
+    "model_type": true,
+    "model_kind": true,
+    "feature_set": true,
+    "context_window": true,
+    "boundary_decoder_is_used": true,
+    "historical_holdout_not_used": true,
+    "iteration2_holdout_not_used": true,
+    "research_only": true
+  },
+  "all_quality_gates_passed": false,
+  "all_integrity_conditions_passed": true,
+  "passed": false,
+  "decision": "do_not_promote",
+  "production_changed": false,
+  "holdout_used_for_training": false,
+  "holdout_used_for_model_selection": false,
+  "holdout_used_for_threshold_tuning": false
+}
